@@ -1,0 +1,26 @@
+get http://localhost:3000/libros
+
+###
+GET http://localhost:3000/libros/2
+
+###
+POST http://localhost:3000/libros HTTP/1.1
+Content-Type: application/json
+
+{
+  "titulo": "1984",
+  "autor": "George Orwell",
+  "año": 1949
+}
+
+###
+PUT http://localhost:3000/libros/1 HTTP/1.1
+Content-Type: application/json
+
+{
+  "titulo": "1984",
+  "autor": "George Orwell",
+  "año": 1948
+}
+
+###
